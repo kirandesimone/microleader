@@ -1,0 +1,22 @@
+[project]
+name = "microleader"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.136.3",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.5.0",
+    "pymongo>=4.17.0",
+    "uvicorn>=0.48.0",
+]
+
+[project.scripts]
+microleader = "microleader_app.main:main"
+
+[tool.uv]
+# Run the dev server (from this project root):
+#   uv run uvicorn microleader_app.main:app --reload --port 8000
+package = false
+

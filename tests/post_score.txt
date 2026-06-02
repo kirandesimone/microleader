@@ -1,0 +1,6 @@
+{
+    "client_app_id": "snake-game",
+    "player": "Alice", 
+    "score": 1500
+}
+
